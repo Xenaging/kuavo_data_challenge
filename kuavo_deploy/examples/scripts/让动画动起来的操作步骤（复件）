@@ -1,0 +1,64 @@
+启动任务
+	cd Kuavo_Data_Challenge_zhu/kuavo-ros-opensource
+	./docker/run_with_gpu.sh
+		重新打开
+	cd src/data_challenge_simulator/examples/deploy
+	python3 deploy.py
+	
+另一个终端()在~/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts$ 下
+	python script.py --task set_joint_angles --config /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/configs/deploy/kuavo_sim_env.yaml
+		现在是script（成功让动画动起来）.py
+		
+		
+把倒下的坐标用上
+
+1.可以检测在台上倒下的情况
+/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/auto_test/eval_kuavo可以检测在台上倒下的情况.py
+	这个是 
+		一个终端启动任务
+			cd Kuavo_Data_Challenge_zhu/kuavo-ros-opensource
+			./docker/run_with_gpu.sh
+				重新打开
+			cd src/data_challenge_simulator/examples/deploy
+			python3 deploy.py
+			
+			
+			
+
+		另一个终端()~/Kuavo_Data_Challenge_zhu/kuavo_data_challenge下
+			conda activate kdc_zhu
+			bash kuavo_deploy/eval_kuavo.sh
+			3
+			/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/configs/deploy/kuavo_sim_env.yaml
+			8
+			
+	这一套
+	每次跑完会在
+		~/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/outputs/eval/take_and_place/tp/run_20250920_175704/epoch110
+	文件夹里生成视频
+	
+2.到200步开始检测
+3.检测倒下位置（xyz和四元数）
+	/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/outputs/eval/take_and_place/tp/run_20250920_175704/s2j（可以生成kuavo的指令但是还没有验证指令对不，需要发布话题）.py
+3.生成抓取的关节数据（ik逆解）
+	/home/robot/kuavo-ros-opensource/src/manipulation_nodes/motion_capture_ik/scripts/examples/example_ik_srv（kuavo_ik逆解三维坐标）.py
+		但是现在并不能产生z轴的准确位置
+			我怀疑是kuavo初始位置影响的
+			是有影响的
+				roslaunch data_challenge_simulator load_kuavo_mujoco_sim2.launch
+				和
+				python3 deploy.py      
+				的初始位置不同，在执行
+					(kdc_zhu) robot@robot-3680:~/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts$ python script.py --task set_joint_angles --config /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/configs/deploy/kuavo_sim_env.yaml
+				时，kuavo的姿势不同
+			准备好姿势之后执行逆解后的关节数据
+				如果不合适，这个生成抓取的关节数据的代码是不对的，得重新生成
+4.验证抓取的位置合适不
+	python script.py --task set_joint_angles --config /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/configs/deploy/kuavo_sim_env.yaml
+5.加上moveit和加爪闭合
+
+6.获取最终位置	
+/	home/robot/Kuavo_Data_Challenge_zhu/kuavo-ros-opensource/src/data_challenge_simulator/examples/deploy/eval2.py
+		位置生成在了同文件夹下的/home/robot/Kuavo_Data_Challenge_zhu/kuavo-ros-opensource/src/data_challenge_simulator/examples/deploy/region_log.json
+7.用moveit和加爪松开
+

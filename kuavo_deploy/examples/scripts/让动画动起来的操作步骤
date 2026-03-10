@@ -1,0 +1,10 @@
+启动任务
+	cd Kuavo_Data_Challenge_zhu/kuavo-ros-opensource
+	./docker/run_with_gpu.sh
+		重新打开
+	cd src/data_challenge_simulator/examples/deploy
+	python3 deploy.py
+	
+另一个终端()在~/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts$ 下
+	python script.py --task set_joint_angles --config /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/configs/deploy/kuavo_sim_env.yaml
+		现在是script（成功让动画动起来）.py

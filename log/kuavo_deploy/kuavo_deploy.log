@@ -1,0 +1,1050 @@
+2026-02-06 17:23:37,231 - 🦾 ROBOT | INFO: 使用配置文件: /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/configs/deploy/kuavo_sim_env.yaml | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:688 
+2026-02-06 17:23:37,231 - 🦾 ROBOT | INFO: 执行任务: go_run | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:689 
+2026-02-06 17:23:37,231 - 🦾 ROBOT | INFO: 📡 信号处理器已设置: | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:101 
+2026-02-06 17:23:37,231 - 🦾 ROBOT | INFO:   SIGUSR1 (kill -USR1): 暂停/恢复机械臂运动 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:102 
+2026-02-06 17:23:37,231 - 🦾 ROBOT | INFO:   SIGUSR2 (kill -USR2): 停止机械臂运动 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:103 
+2026-02-06 17:23:37,231 - 🦾 ROBOT | INFO: 🆔 当前进程ID: 619511 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:142 
+2026-02-06 17:23:37,231 - 🦾 ROBOT | INFO: 💡 使用以下命令控制机械臂运动: | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:143 
+2026-02-06 17:23:37,231 - 🦾 ROBOT | INFO:    暂停/恢复: kill -USR1 619511 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:144 
+2026-02-06 17:23:37,231 - 🦾 ROBOT | INFO:    停止运动: kill -USR2 619511 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:145 
+2026-02-06 17:23:37,398 - 🦾 ROBOT | INFO: 成功读取Bag文件: /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/outputs/train/xrcj/act/run_20260204_114142/Cyclical_test_smarter__0915_zctest208_20250916113759.bag，话题数量: 2 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:317 
+2026-02-06 17:23:37,512 - 🦾 ROBOT | INFO: config_path: /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/configs/deploy/kuavo_sim_env.yaml | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:58 
+2026-02-06 17:23:39,093 - 🦾 ROBOT | INFO: 检查ROS话题 (8个): | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:230 
+2026-02-06 17:23:39,094 - 🦾 ROBOT | INFO: ================================================== | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:231 
+2026-02-06 17:23:39,104 - 🦾 ROBOT | INFO: ✅ /sensors_data_raw (0.010s) | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:258 
+2026-02-06 17:23:39,125 - 🦾 ROBOT | INFO: ✅ /cam_h/color/image_raw/compressed (0.020s) | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:258 
+2026-02-06 17:23:39,135 - 🦾 ROBOT | INFO: ✅ /cam_l/color/image_raw/compressed (0.010s) | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:258 
+2026-02-06 17:23:39,145 - 🦾 ROBOT | INFO: ✅ /cam_r/color/image_raw/compressed (0.010s) | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:258 
+2026-02-06 17:23:39,166 - 🦾 ROBOT | INFO: ✅ /cam_h/depth/image_raw/compressedDepth (0.020s) | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:258 
+2026-02-06 17:23:39,176 - 🦾 ROBOT | INFO: ✅ /cam_l/depth/image_rect_raw/compressedDepth (0.010s) | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:258 
+2026-02-06 17:23:39,216 - 🦾 ROBOT | INFO: ✅ /cam_r/depth/image_rect_raw/compressedDepth (0.040s) | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:258 
+2026-02-06 17:23:39,227 - 🦾 ROBOT | INFO: ✅ /gripper/state (0.010s) | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:258 
+2026-02-06 17:23:39,227 - 🦾 ROBOT | INFO: ================================================== | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:264 
+2026-02-06 17:23:39,227 - 🦾 ROBOT | INFO: 结果: 8/8 个话题可用 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:265 
+2026-02-06 17:23:39,227 - 🦾 ROBOT | INFO: Inializing done! | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:143 
+/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.robot_state to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.robot_state` for environment variables or `env.get_wrapper_attr('robot_state')` that will search the reminding wrappers.[0m
+  logger.warn(
+2026-02-06 17:23:39,229 - 🦾 ROBOT | INFO: 🔧 初始关节角度: ['5.1', '-0.1', '0.3', '-14.6', '-2.4', '0.2', '0.5', '5.1', '0.0', '-0.4', '-14.7', '2.4', '-0.2', '0.5']° | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:171 
+2026-02-06 17:23:39,229 - 🦾 ROBOT | INFO: 机械臂初始化成功 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:694 
+2026-02-06 17:23:39,229 - 🦾 ROBOT | INFO: 开始执行任务: go_run | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:719 
+2026-02-06 17:23:40,230 - 🦾 ROBOT | INFO: 当前关节角度: ['5.1', '-0.1', '0.3', '-14.6', '-2.4', '0.2', '0.5', '5.1', '0.0', '-0.4', '-14.7', '2.4', '-0.2', '0.5']° | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:540 
+2026-02-06 17:23:40,236 - 🦾 ROBOT | INFO: 机械臂运动进度 0/100，当前关节角度: ['5.1', '-0.1', '0.3', '-14.6', '-2.4', '0.2', '0.5', '5.1', '0.0', '-0.4', '-14.7', '2.4', '-0.2', '0.5']° | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:557 
+/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.which_arm to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.which_arm` for environment variables or `env.get_wrapper_attr('which_arm')` that will search the reminding wrappers.[0m
+  logger.warn(
+/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.arm_init to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.arm_init` for environment variables or `env.get_wrapper_attr('arm_init')` that will search the reminding wrappers.[0m
+  logger.warn(
+/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.robot to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.robot` for environment variables or `env.get_wrapper_attr('robot')` that will search the reminding wrappers.[0m
+  logger.warn(
+2026-02-06 17:23:40,340 - 🦾 ROBOT | INFO: 机械臂运动进度 10/100，当前关节角度: ['4.0', '0.3', '-0.4', '-14.2', '-2.9', '1.9', '0.8', '4.1', '0.2', '-1.6', '-14.2', '0.8', '-1.7', '0.5']° | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:557 
+2026-02-06 17:23:40,443 - 🦾 ROBOT | INFO: 机械臂运动进度 20/100，当前关节角度: ['3.0', '0.7', '-1.1', '-13.8', '-3.3', '3.6', '1.1', '3.1', '0.4', '-2.9', '-13.7', '-0.9', '-3.2', '0.5']° | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:557 
+2026-02-06 17:23:40,547 - 🦾 ROBOT | INFO: 机械臂运动进度 30/100，当前关节角度: ['1.9', '1.1', '-1.8', '-13.4', '-3.7', '5.3', '1.5', '2.1', '0.5', '-4.2', '-13.2', '-2.5', '-4.7', '0.5']° | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:557 
+2026-02-06 17:23:40,650 - 🦾 ROBOT | INFO: 机械臂运动进度 40/100，当前关节角度: ['0.8', '1.5', '-2.5', '-13.1', '-4.2', '7.1', '1.8', '1.1', '0.7', '-5.5', '-12.7', '-4.2', '-6.2', '0.5']° | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:557 
+2026-02-06 17:23:40,754 - 🦾 ROBOT | INFO: 机械臂运动进度 50/100，当前关节角度: ['-0.2', '1.9', '-3.2', '-12.7', '-4.6', '8.8', '2.2', '0.1', '0.8', '-6.7', '-12.2', '-5.8', '-7.7', '0.5']° | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:557 
+2026-02-06 17:23:40,858 - 🦾 ROBOT | INFO: 机械臂运动进度 60/100，当前关节角度: ['-1.3', '2.3', '-3.8', '-12.3', '-5.1', '10.5', '2.5', '-0.9', '1.0', '-8.0', '-11.7', '-7.5', '-9.3', '0.5']° | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:557 
+2026-02-06 17:23:40,963 - 🦾 ROBOT | INFO: 机械臂运动进度 70/100，当前关节角度: ['-2.4', '2.7', '-4.5', '-11.9', '-5.5', '12.2', '2.8', '-1.9', '1.2', '-9.3', '-11.2', '-9.2', '-10.8', '0.5']° | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:557 
+2026-02-06 17:23:41,066 - 🦾 ROBOT | INFO: 机械臂运动进度 80/100，当前关节角度: ['-3.4', '3.1', '-5.2', '-11.5', '-5.9', '14.0', '3.2', '-2.9', '1.3', '-10.5', '-10.7', '-10.8', '-12.3', '0.5']° | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:557 
+2026-02-06 17:23:41,169 - 🦾 ROBOT | INFO: 机械臂运动进度 90/100，当前关节角度: ['-4.5', '3.5', '-5.9', '-11.1', '-6.4', '15.7', '3.5', '-3.9', '1.5', '-11.8', '-10.3', '-12.5', '-13.8', '0.5']° | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:557 
+/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.eef_type to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.eef_type` for environment variables or `env.get_wrapper_attr('eef_type')` that will search the reminding wrappers.[0m
+  logger.warn(
+2026-02-06 17:23:41,427 - 🦾 ROBOT | INFO: 成功读取Bag文件: /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/outputs/train/xrcj/act/run_20260204_114142/Cyclical_test_smarter__0915_zctest208_20250916113759.bag，话题数量: 1 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:317 
+2026-02-06 17:23:41,427 - 🦾 ROBOT | INFO: 将回放 /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/outputs/train/xrcj/act/run_20260204_114142/Cyclical_test_smarter__0915_zctest208_20250916113759.bag 中的 ['/kuavo_arm_traj'] 主题的消息 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:412 
+2026-02-06 17:23:41,427 - 🦾 ROBOT | INFO: 开始均匀播放 893 步消息数据 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:429 
+2026-02-06 17:23:41,427 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 2/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,437 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 3/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,447 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 4/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,458 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 5/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,467 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 6/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,477 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 7/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,487 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 8/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,497 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 9/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,507 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 10/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,517 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 11/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,527 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 12/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,537 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 13/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,547 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 14/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,557 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 15/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,567 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 16/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,577 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 17/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,587 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 18/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,597 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 19/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,608 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 20/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,617 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 21/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,627 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 22/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,637 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 23/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,647 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 24/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,657 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 25/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,667 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 26/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,677 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 27/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,687 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 28/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,697 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 29/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,707 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 30/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,717 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 31/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,727 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 32/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,737 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 33/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,747 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 34/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,757 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 35/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,767 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 36/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,777 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 37/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,787 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 38/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,797 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 39/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,807 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 40/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,817 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 41/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,827 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 42/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,837 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 43/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,847 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 44/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,857 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 45/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,868 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 46/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,877 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 47/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,887 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 48/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,897 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 49/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,907 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 50/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,917 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 51/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,928 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 52/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,937 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 53/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,947 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 54/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,957 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 55/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,967 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 56/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,977 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 57/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,987 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 58/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:41,997 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 59/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,007 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 60/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,017 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 61/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,027 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 62/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,037 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 63/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,047 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 64/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,057 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 65/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,067 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 66/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,077 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 67/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,087 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 68/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,097 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 69/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,107 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 70/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,117 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 71/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,127 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 72/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,137 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 73/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,147 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 74/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,157 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 75/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,167 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 76/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,177 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 77/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,187 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 78/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,197 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 79/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,208 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 80/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,217 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 81/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,227 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 82/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,237 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 83/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,248 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 84/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,257 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 85/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,267 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 86/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,277 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 87/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,287 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 88/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,297 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 89/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,307 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 90/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,317 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 91/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,327 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 92/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,337 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 93/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,347 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 94/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,357 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 95/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,367 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 96/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,377 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 97/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,387 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 98/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,397 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 99/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,407 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 100/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,417 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 101/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,427 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 102/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,437 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 103/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,447 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 104/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,457 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 105/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,467 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 106/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,477 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 107/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,487 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 108/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,497 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 109/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,507 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 110/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,517 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 111/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,527 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 112/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,537 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 113/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,547 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 114/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,557 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 115/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,568 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 116/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,577 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 117/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,587 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 118/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,597 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 119/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,607 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 120/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,617 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 121/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,627 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 122/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,637 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 123/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,647 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 124/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,657 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 125/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,667 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 126/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,677 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 127/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,687 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 128/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,697 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 129/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,707 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 130/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,717 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 131/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,727 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 132/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,737 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 133/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,748 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 134/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,757 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 135/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,767 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 136/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,777 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 137/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,787 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 138/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,797 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 139/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,807 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 140/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,817 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 141/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,827 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 142/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,837 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 143/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,847 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 144/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,857 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 145/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,867 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 146/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,877 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 147/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,888 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 148/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,897 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 149/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,907 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 150/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,917 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 151/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,927 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 152/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,937 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 153/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,947 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 154/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,957 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 155/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,967 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 156/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,977 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 157/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,987 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 158/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:42,998 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 159/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,007 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 160/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,017 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 161/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,027 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 162/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,038 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 163/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,047 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 164/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,057 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 165/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,067 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 166/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,077 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 167/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,087 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 168/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,097 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 169/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,107 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 170/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,117 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 171/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,127 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 172/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,137 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 173/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,147 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 174/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,157 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 175/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,167 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 176/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,177 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 177/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,187 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 178/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,197 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 179/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,207 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 180/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,217 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 181/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,228 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 182/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,237 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 183/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,247 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 184/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,257 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 185/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,267 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 186/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,277 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 187/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,287 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 188/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,297 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 189/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,307 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 190/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,317 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 191/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,327 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 192/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,337 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 193/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,347 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 194/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,357 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 195/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,367 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 196/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,377 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 197/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,387 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 198/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,397 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 199/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,407 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 200/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,418 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 201/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,427 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 202/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,437 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 203/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,447 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 204/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,457 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 205/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,467 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 206/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,477 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 207/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,487 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 208/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,497 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 209/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,507 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 210/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,517 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 211/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,527 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 212/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,537 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 213/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,547 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 214/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,557 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 215/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,567 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 216/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,577 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 217/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,587 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 218/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,597 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 219/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,607 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 220/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,617 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 221/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,627 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 222/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,637 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 223/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,647 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 224/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,657 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 225/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,667 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 226/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,677 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 227/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,687 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 228/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,697 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 229/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,707 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 230/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,717 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 231/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,727 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 232/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,737 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 233/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,747 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 234/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,757 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 235/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,767 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 236/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,777 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 237/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,787 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 238/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,797 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 239/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,807 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 240/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,817 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 241/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,827 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 242/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,837 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 243/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,847 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 244/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,857 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 245/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,867 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 246/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,877 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 247/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,887 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 248/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,897 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 249/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,907 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 250/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,917 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 251/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,927 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 252/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,937 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 253/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,947 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 254/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,957 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 255/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,967 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 256/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,977 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 257/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,987 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 258/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:43,997 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 259/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,007 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 260/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,018 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 261/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,027 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 262/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,037 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 263/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,047 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 264/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,057 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 265/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,067 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 266/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,077 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 267/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,087 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 268/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,097 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 269/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,107 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 270/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,117 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 271/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,127 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 272/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,137 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 273/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,147 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 274/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,157 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 275/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,167 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 276/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,177 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 277/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,187 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 278/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,197 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 279/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,207 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 280/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,217 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 281/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,227 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 282/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,237 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 283/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,247 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 284/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,257 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 285/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,267 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 286/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,277 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 287/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,287 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 288/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,297 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 289/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,307 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 290/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,317 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 291/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,327 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 292/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,337 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 293/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,347 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 294/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,357 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 295/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,367 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 296/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,377 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 297/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,387 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 298/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,397 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 299/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,407 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 300/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,417 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 301/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,427 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 302/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,437 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 303/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,447 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 304/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,457 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 305/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,468 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 306/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,477 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 307/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,487 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 308/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,497 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 309/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,507 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 310/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,517 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 311/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,527 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 312/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,537 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 313/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,547 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 314/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,557 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 315/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,567 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 316/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,577 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 317/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,587 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 318/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,597 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 319/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,607 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 320/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,618 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 321/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,627 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 322/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,637 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 323/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,647 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 324/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,657 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 325/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,667 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 326/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,677 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 327/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,687 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 328/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,697 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 329/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,707 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 330/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,717 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 331/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,727 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 332/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,737 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 333/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,747 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 334/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,757 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 335/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,767 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 336/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,777 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 337/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,787 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 338/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,797 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 339/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,807 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 340/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,817 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 341/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,827 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 342/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,837 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 343/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,847 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 344/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,857 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 345/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,867 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 346/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,877 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 347/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,887 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 348/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,897 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 349/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,907 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 350/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,917 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 351/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,927 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 352/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,937 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 353/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,947 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 354/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,957 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 355/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,967 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 356/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,977 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 357/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,987 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 358/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:44,998 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 359/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,007 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 360/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,017 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 361/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,027 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 362/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,037 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 363/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,047 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 364/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,057 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 365/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,067 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 366/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,077 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 367/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,087 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 368/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,097 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 369/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,107 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 370/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,117 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 371/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,127 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 372/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,137 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 373/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,147 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 374/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,157 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 375/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,167 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 376/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,177 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 377/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,188 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 378/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,197 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 379/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,207 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 380/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,217 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 381/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,227 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 382/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,237 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 383/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,247 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 384/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,257 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 385/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,267 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 386/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,277 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 387/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,287 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 388/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,297 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 389/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,307 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 390/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,317 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 391/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,327 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 392/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,338 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 393/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,347 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 394/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,357 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 395/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,367 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 396/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,377 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 397/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,387 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 398/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,397 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 399/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,407 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 400/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,417 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 401/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,427 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 402/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,437 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 403/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,447 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 404/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,457 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 405/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,467 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 406/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,477 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 407/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,487 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 408/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,497 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 409/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,507 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 410/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,517 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 411/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,527 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 412/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,537 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 413/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,547 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 414/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,557 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 415/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,567 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 416/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,577 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 417/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,587 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 418/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,597 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 419/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,607 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 420/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,617 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 421/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,627 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 422/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,637 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 423/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,647 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 424/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,657 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 425/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,667 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 426/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,677 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 427/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,687 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 428/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,697 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 429/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,707 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 430/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,717 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 431/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,727 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 432/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,737 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 433/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,747 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 434/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,757 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 435/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,767 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 436/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,777 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 437/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,787 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 438/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,797 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 439/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,807 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 440/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,817 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 441/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,827 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 442/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,837 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 443/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,847 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 444/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,857 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 445/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,867 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 446/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,877 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 447/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,887 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 448/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,897 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 449/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,907 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 450/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,917 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 451/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,927 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 452/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,937 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 453/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,947 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 454/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,957 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 455/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,967 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 456/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,977 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 457/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,987 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 458/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:45,997 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 459/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,007 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 460/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,017 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 461/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,027 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 462/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,037 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 463/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,047 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 464/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,057 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 465/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,067 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 466/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,077 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 467/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,087 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 468/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,097 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 469/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,107 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 470/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,117 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 471/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,127 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 472/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,137 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 473/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,147 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 474/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,157 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 475/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,167 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 476/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,177 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 477/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,187 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 478/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,197 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 479/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,207 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 480/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,217 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 481/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,227 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 482/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,237 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 483/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,247 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 484/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,257 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 485/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,267 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 486/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,277 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 487/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,287 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 488/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,297 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 489/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,307 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 490/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,317 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 491/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,327 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 492/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,337 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 493/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,347 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 494/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,357 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 495/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,367 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 496/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,377 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 497/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,387 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 498/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,397 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 499/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,407 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 500/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,417 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 501/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,427 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 502/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,437 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 503/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,447 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 504/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,457 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 505/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,467 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 506/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,477 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 507/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,487 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 508/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,497 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 509/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,507 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 510/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,517 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 511/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,527 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 512/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,537 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 513/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,547 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 514/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,557 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 515/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,567 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 516/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,577 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 517/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,587 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 518/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,597 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 519/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,607 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 520/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,617 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 521/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,627 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 522/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,637 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 523/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,647 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 524/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,657 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 525/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,667 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 526/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,677 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 527/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,687 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 528/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,698 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 529/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,707 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 530/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,717 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 531/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,727 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 532/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,737 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 533/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,747 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 534/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,757 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 535/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,767 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 536/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,777 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 537/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,787 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 538/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,797 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 539/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,807 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 540/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,817 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 541/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,827 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 542/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,837 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 543/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,847 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 544/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,857 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 545/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,867 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 546/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,877 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 547/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,887 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 548/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,897 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 549/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,907 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 550/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,917 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 551/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,927 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 552/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,937 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 553/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,947 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 554/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,957 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 555/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,967 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 556/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,977 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 557/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,987 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 558/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:46,997 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 559/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,007 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 560/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,017 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 561/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,027 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 562/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,038 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 563/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,047 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 564/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,057 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 565/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,067 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 566/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,077 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 567/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,087 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 568/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,097 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 569/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,107 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 570/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,117 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 571/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,127 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 572/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,137 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 573/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,147 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 574/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,157 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 575/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,167 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 576/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,177 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 577/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,187 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 578/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,197 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 579/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,207 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 580/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,217 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 581/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,227 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 582/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,237 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 583/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,247 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 584/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,257 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 585/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,267 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 586/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,277 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 587/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,287 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 588/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,297 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 589/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,307 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 590/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,317 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 591/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,327 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 592/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,337 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 593/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,347 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 594/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,357 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 595/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,367 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 596/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,377 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 597/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,387 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 598/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,397 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 599/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,407 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 600/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,417 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 601/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,427 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 602/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,437 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 603/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,447 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 604/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,457 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 605/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,467 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 606/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,477 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 607/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,487 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 608/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,497 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 609/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,507 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 610/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,517 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 611/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,527 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 612/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,537 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 613/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,547 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 614/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,557 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 615/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,567 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 616/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,577 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 617/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,587 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 618/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,597 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 619/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,607 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 620/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,617 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 621/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,627 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 622/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,637 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 623/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,647 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 624/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,657 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 625/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,667 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 626/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,677 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 627/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,687 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 628/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,697 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 629/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,707 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 630/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,717 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 631/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,727 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 632/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,737 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 633/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,747 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 634/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,757 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 635/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,767 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 636/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,777 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 637/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,787 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 638/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,797 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 639/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,807 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 640/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,817 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 641/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,827 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 642/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,837 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 643/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,847 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 644/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,857 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 645/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,867 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 646/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,877 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 647/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,887 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 648/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,897 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 649/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,907 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 650/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,917 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 651/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,927 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 652/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,937 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 653/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,947 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 654/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,957 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 655/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,967 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 656/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,977 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 657/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,987 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 658/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:47,997 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 659/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,007 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 660/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,018 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 661/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,027 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 662/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,037 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 663/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,047 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 664/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,057 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 665/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,067 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 666/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,077 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 667/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,087 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 668/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,097 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 669/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,107 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 670/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,117 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 671/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,127 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 672/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,137 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 673/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,147 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 674/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,157 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 675/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,168 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 676/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,177 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 677/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,187 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 678/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,197 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 679/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,207 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 680/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,217 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 681/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,227 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 682/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,237 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 683/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,247 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 684/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,257 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 685/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,267 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 686/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,277 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 687/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,287 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 688/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,297 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 689/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,307 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 690/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,318 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 691/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,327 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 692/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,337 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 693/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,347 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 694/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,357 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 695/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,367 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 696/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,377 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 697/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,387 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 698/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,397 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 699/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,407 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 700/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,417 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 701/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,427 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 702/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,437 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 703/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,447 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 704/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,457 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 705/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,467 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 706/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,477 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 707/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,487 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 708/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,497 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 709/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,507 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 710/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,517 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 711/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,527 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 712/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,537 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 713/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,547 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 714/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,557 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 715/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,567 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 716/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,577 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 717/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,587 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 718/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,597 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 719/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,607 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 720/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,617 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 721/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,627 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 722/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,637 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 723/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,647 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 724/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,657 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 725/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,667 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 726/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,677 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 727/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,687 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 728/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,697 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 729/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,707 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 730/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,717 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 731/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,727 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 732/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,737 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 733/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,747 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 734/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,757 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 735/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,767 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 736/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,777 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 737/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,787 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 738/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,797 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 739/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,807 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 740/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,817 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 741/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,827 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 742/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,837 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 743/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,847 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 744/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,857 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 745/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,867 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 746/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,877 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 747/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,887 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 748/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,897 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 749/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,907 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 750/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,917 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 751/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,927 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 752/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,937 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 753/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,947 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 754/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,957 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 755/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,967 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 756/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,977 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 757/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,987 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 758/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:48,997 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 759/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,007 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 760/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,017 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 761/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,027 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 762/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,037 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 763/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,047 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 764/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,057 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 765/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,067 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 766/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,077 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 767/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,087 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 768/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,097 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 769/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,107 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 770/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,117 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 771/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,127 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 772/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,137 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 773/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,147 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 774/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,157 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 775/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,167 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 776/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,177 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 777/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,187 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 778/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,197 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 779/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,207 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 780/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,217 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 781/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,227 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 782/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,237 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 783/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,247 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 784/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,257 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 785/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,267 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 786/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,277 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 787/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,287 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 788/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,297 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 789/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,307 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 790/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,317 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 791/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,327 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 792/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,337 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 793/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,348 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 794/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,357 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 795/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,367 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 796/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,377 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 797/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,387 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 798/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,397 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 799/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,407 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 800/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,417 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 801/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,427 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 802/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,437 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 803/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,447 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 804/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,457 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 805/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,467 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 806/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,477 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 807/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,487 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 808/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,497 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 809/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,507 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 810/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,517 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 811/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,527 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 812/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,537 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 813/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,547 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 814/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,557 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 815/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,567 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 816/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,577 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 817/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,587 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 818/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,597 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 819/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,608 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 820/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,617 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 821/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,627 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 822/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,637 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 823/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,647 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 824/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,657 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 825/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,667 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 826/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,678 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 827/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,687 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 828/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,697 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 829/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,707 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 830/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,717 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 831/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,727 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 832/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,737 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 833/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,747 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 834/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,757 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 835/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,767 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 836/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,777 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 837/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,787 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 838/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,797 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 839/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,807 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 840/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,817 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 841/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,828 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 842/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,837 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 843/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,847 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 844/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,857 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 845/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,867 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 846/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,877 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 847/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,887 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 848/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,897 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 849/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,907 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 850/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,917 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 851/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,927 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 852/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,937 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 853/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,947 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 854/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,957 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 855/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,967 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 856/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,977 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 857/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,987 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 858/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:49,997 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 859/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,007 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 860/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,018 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 861/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,027 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 862/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,037 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 863/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,047 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 864/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,057 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 865/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,067 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 866/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,077 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 867/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,087 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 868/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,097 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 869/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,107 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 870/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,117 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 871/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,127 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 872/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,137 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 873/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,147 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 874/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,157 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 875/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,167 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 876/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,177 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 877/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,187 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 878/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,197 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 879/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,207 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 880/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,217 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 881/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,227 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 882/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,237 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 883/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,247 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 884/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,257 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 885/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,267 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 886/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,277 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 887/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,287 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 888/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,297 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 889/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,307 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 890/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,317 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 891/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,327 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 892/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,337 - 🦾 ROBOT | DEBUG: 发布 /kuavo_arm_traj 消息 893/893 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:455 
+2026-02-06 17:23:50,347 - 🦾 ROBOT | INFO: 消息序列播放完成 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:473 
+--- Logging error ---
+Traceback (most recent call last):
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/logging/__init__.py", line 1100, in emit
+    msg = self.format(record)
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/logging/__init__.py", line 943, in format
+    return fmt.format(record)
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/utils/logging_utils.py", line 75, in format
+    formatted_message = super().format(record)
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/logging/__init__.py", line 678, in format
+    record.message = record.getMessage()
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/logging/__init__.py", line 368, in getMessage
+    msg = msg % self.args
+TypeError: not all arguments converted during string formatting
+Call stack:
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py", line 729, in <module>
+    main()
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py", line 720, in main
+    task_map[args.task]()
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py", line 613, in go_run
+    self.run()
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py", line 618, in run
+    kuavo_eval(config_path=self.config_path, env=self.env)
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py", line 295, in kuavo_eval
+    main(config_path, env)
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py", line 141, in main
+    log_model.info("🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠:",pretrained_path)
+Message: '🧠 MODEL | INFO: 🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠: | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py:141 '
+Arguments: (PosixPath('outputs/train/xrcj/act/run_20260204_114142/epoch180'),)
+--- Logging error ---
+Traceback (most recent call last):
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/logging/handlers.py", line 73, in emit
+    if self.shouldRollover(record):
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/logging/handlers.py", line 196, in shouldRollover
+    msg = "%s\n" % self.format(record)
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/logging/__init__.py", line 943, in format
+    return fmt.format(record)
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/logging/__init__.py", line 678, in format
+    record.message = record.getMessage()
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/logging/__init__.py", line 368, in getMessage
+    msg = msg % self.args
+TypeError: not all arguments converted during string formatting
+Call stack:
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py", line 729, in <module>
+    main()
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py", line 720, in main
+    task_map[args.task]()
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py", line 613, in go_run
+    self.run()
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py", line 618, in run
+    kuavo_eval(config_path=self.config_path, env=self.env)
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py", line 295, in kuavo_eval
+    main(config_path, env)
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py", line 141, in main
+    log_model.info("🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠:",pretrained_path)
+Message: '🧠 MODEL | INFO: 🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠🧠: | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py:141 '
+Arguments: (PosixPath('outputs/train/xrcj/act/run_20260204_114142/epoch180'),)
+2026-02-06 17:24:03,182 - 🧠 MODEL | INFO: Model loaded from outputs/train/xrcj/act/run_20260204_114142/epoch180 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py:109 
+2026-02-06 17:24:03,182 - 🧠 MODEL | INFO: Model n_obs_steps: 1 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py:110 
+2026-02-06 17:24:03,182 - 🧠 MODEL | INFO: Model device: cuda | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py:111 
+2026-02-06 17:24:03,182 - 🧠 MODEL | INFO: policy.config.input_features: {'observation.state': PolicyFeature(type=<FeatureType.STATE: 'STATE'>, shape=(8,)), 'observation.images.head_cam_h': PolicyFeature(type=<FeatureType.VISUAL: 'VISUAL'>, shape=(3, 480, 640)), 'observation.depth_h': PolicyFeature(type=<FeatureType.DEPTH: 'DEPTH'>, shape=(1, 480, 640)), 'observation.images.wrist_cam_r': PolicyFeature(type=<FeatureType.VISUAL: 'VISUAL'>, shape=(3, 480, 640)), 'observation.depth_r': PolicyFeature(type=<FeatureType.DEPTH: 'DEPTH'>, shape=(1, 480, 640))} | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py:152 
+2026-02-06 17:24:03,182 - 🦾 ROBOT | INFO: env.observation_space: Dict('observation.state': Box([-3.1415927 -3.1415927 -3.1415927 -3.1415927 -3.1415927 -3.1415927
+ -3.1415927  0.       ], [3.1415927 3.1415927 3.1415927 3.1415927 3.1415927 3.1415927 3.1415927
+ 1.       ], (8,), float32), 'observation.images.head_cam_h': Box(0, 255, (480, 640, 3), uint8), 'observation.depth_h': Box(0, 65535, (1, 480, 640), uint16), 'observation.images.wrist_cam_l': Box(0, 255, (480, 640, 3), uint8), 'observation.depth_l': Box(0, 65535, (1, 480, 640), uint16), 'observation.images.wrist_cam_r': Box(0, 255, (480, 640, 3), uint8), 'observation.depth_r': Box(0, 65535, (1, 480, 640), uint16)) | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py:153 
+2026-02-06 17:24:03,182 - 🧠 MODEL | INFO: policy.config.output_features: {'action': PolicyFeature(type=<FeatureType.ACTION: 'ACTION'>, shape=(8,))} | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py:157 
+2026-02-06 17:24:03,182 - 🦾 ROBOT | INFO: env.action_space: Box([-3.14159265 -3.14159265 -3.14159265 -3.14159265 -3.14159265 -3.14159265
+ -3.14159265  0.        ], [3.14159265 3.14159265 3.14159265 3.14159265 3.14159265 3.14159265
+ 3.14159265 1.        ], (8,), float64) | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py:158 
+kuavo-humanoid-sdk log_file: ./log/kuavo_humanoid_sdk/kuavo_humanoid_sdk.log
+Loading weights from local directory
+Evaluating model:   0%|          | 0/100 [00:00<?, ?episode/s]/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/site-packages/gymnasium/utils/passive_env_checker.py:135: UserWarning: [33mWARN: The obs returned by the `reset()` method was expecting numpy array dtype to be float32, actual type: float64[0m
+  logger.warn(
+/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/site-packages/gymnasium/utils/passive_env_checker.py:159: UserWarning: [33mWARN: The obs returned by the `reset()` method is not within the observation space.[0m
+  logger.warn(f"{pre} is not within the observation space.")
+set_external_control_arm_mode KuavoArmCtrlMode.ExternalControl
+
+Episode 1:   0%|          | 0/300 [00:00<?, ?step/s][A2026-02-06 17:24:05,608 - 🦾 ROBOT | INFO: action: [-0.09933168 -0.06123179  0.3877915  -1.9888829   0.6225753  -0.348002
+  0.1842423   0.04301277] | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:317 
+2026-02-06 17:24:05,608 - 🦾 ROBOT | INFO: clip action: [-0.09933168 -0.06123179  0.38779151 -1.9888829   0.62257528 -0.34800199
+  0.18424229  0.04301277] | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:320 
+
+                                                    [AEvaluating model:   0%|          | 0/100 [00:02<?, ?episode/s]
+Traceback (most recent call last):
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py", line 720, in main
+    task_map[args.task]()
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py", line 613, in go_run
+    self.run()
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py", line 618, in run
+    kuavo_eval(config_path=self.config_path, env=self.env)
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py", line 295, in kuavo_eval
+    main(config_path, env)
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/eval/eval_kuavo.py", line 235, in main
+    numpy_observation, reward, terminated, truncated, info = env.step(numpy_action)
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/site-packages/gymnasium/wrappers/time_limit.py", line 57, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/site-packages/gymnasium/wrappers/order_enforcing.py", line 56, in step
+    return self.env.step(action)
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/site-packages/gymnasium/wrappers/env_checker.py", line 49, in step
+    return env_step_passive_checker(self.env, action)
+  File "/home/robot/anaconda3/envs/kdc_zhu/lib/python3.10/site-packages/gymnasium/utils/passive_env_checker.py", line 208, in env_step_passive_checker
+    result = env.step(action)
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py", line 321, in step
+    self.exec_action(action)
+  File "/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py", line 392, in exec_action
+    eef_msg.position = np.concatenate(([0], [action[15]*255]), axis=0)
+IndexError: index 15 is out of bounds for axis 0 with size 8
+2026-02-06 17:24:05,638 - 🦾 ROBOT | ERROR: 执行任务 go_run 时发生错误: index 15 is out of bounds for axis 0 with size 8 | /home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/kuavo_deploy/examples/scripts/script.py:726 

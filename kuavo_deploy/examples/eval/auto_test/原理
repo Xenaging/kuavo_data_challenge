@@ -1,0 +1,38 @@
+启动任务
+	cd kuavo-ros-opensource
+	./docker/run_with_gpu.sh
+	cd src/data_challenge_simulator/examples/deploy
+	
+	python3 deploy.py的
+		AUTO_TEST_SCRIPT="$SCRIPT_DIR/examples/scripts/script_auto_test.py"这一行
+		转到
+		sript_auto_test.py的
+			def auto_test(self) -> None:
+			"""执行自动测试"""
+			from kuavo_deploy.examples.eval.auto_test.eval_kuavo_autotest import kuavo_eval_autotest
+			kuavo_eval_autotest(config_path=self.config_path)
+		转到
+		kuavo_deploy.examples.eval.auto_test.eval_kuavo_autotest 的
+		result = subprocess.run(['python', '-c', f'from kuavo_deploy.examples.eval.auto_test.eval_kuavo import kuavo_eval; kuavo_eval("{config_path}", {episode})'], 
+                                capture_output=False, text=True)
+               转到
+               kuavo_deploy.examples.eval.auto_test.eval_kuavo的
+		       	steps_records.append({
+		    "object_position": latest_object_position,
+		    "object_orientation": latest_object_orientation,
+		    "joint_state": joint_list,
+		})
+			如果想单独运行eval_kuavo.py
+				先在终端启动ros，也就是
+				# root @ robot-3680 in ~/kuavo_ws/src/data_challenge_simulator/examples/deploy on git:opensource/kuavo-data-challenge x [21:37:12] C:130
+$ python3 deploy.py
+				然后修改config_path = Path("/media/ks/Lenovo/phd_learning/kuavo_data_challenge/configs/deploy/kuavo_sim_env.yaml")
+
+	
+	
+
+另一个终端()~/Kuavo_Data_Challenge_zhu/kuavo_data_challenge下
+	bash kuavo_deploy/eval_kuavo.sh
+	3
+	/home/robot/Kuavo_Data_Challenge_zhu/kuavo_data_challenge/configs/deploy/kuavo_sim_env.yaml
+	8
