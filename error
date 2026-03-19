@@ -1,0 +1,10 @@
+INFO: clip action: [nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan nan], check time: 0.000s | /home/leju-user/Downloads/kuavo_data_pi05/kuavo_data_challenge/kuavo_deploy/kuavo_env/KuavoBaseRosEnv.py:336 
+	make following difference:
+		change kuavo-humanoid-sdk  from 1.3.3   to  1.2.2        
+			train in this version because of the robot's topic in this version during collecting data
+			kuavo-humanoid-sdk in 1.3.3 in absolute increment way
+	deploy model in
+		kuavo-humanoid-sdk    1.2.2
+		lerobot	0.4.3
+			related with python verison
+	
